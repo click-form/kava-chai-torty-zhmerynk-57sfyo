@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Про нас — Кава, чай, торти</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" data-i18n="brand_name">Кава, чай, торти</a>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" class="active" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_services">Меню</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+      <div class="lang-switch">
+        <button data-lang="uk" class="lang-btn active">UA</button>
+        <button data-lang="ru" class="lang-btn">RU</button>
+        <button data-lang="en" class="lang-btn">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <h1 data-i18n="about_heading">Про заклад</h1>
+    
+    <div class="about-layout">
+      <div class="about-text">
+        <p data-i18n="about_p1">«Кава, чай, торти» спеціалізується на приготуванні кавових напоїв, чаю та свіжих десертів. Заклад пропонує відвідувачам комфортне місце для відпочинку та насолоди солодощами.</p>
+        <p data-i18n="about_p2">У закладі можна придбати різноманітні торти, тістечка та широкий асортимент гарячих напоїв. Зручний графік роботи дозволяє завітати на ранкову каву чи вечірній чай у будь-який день тижня.</p>
+      </div>
+      <figure class="about-figure">
+        <img src="images/photo-02.jpg" alt="Кава, чай, торти вітрина" loading="lazy">
+      </figure>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p data-i18n="brand_name">Кава, чай, торти</p>
+      <p data-i18n="footer_address">вулиця Володимира Великого, 7, Жмеринка</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
