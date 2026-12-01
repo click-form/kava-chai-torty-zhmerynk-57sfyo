@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню — Кава, чай, торти</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" data-i18n="brand_name">Кава, чай, торти</a>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" class="active" data-i18n="nav_services">Меню</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+      <div class="lang-switch">
+        <button data-lang="uk" class="lang-btn active">UA</button>
+        <button data-lang="ru" class="lang-btn">RU</button>
+        <button data-lang="en" class="lang-btn">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <h1 data-i18n="services_heading">Меню та товари</h1>
+    <p class="lead" data-i18n="services_lead">Позиції, які доступні у нашому асортименті щодня.</p>
+    
+    <ul class="menu-list">
+      <li class="menu-item">
+        <h3 data-i18n="menu_item_1">Кава</h3>
+        <p data-i18n="menu_desc_1">Класичні гарячі кавові напої.</p>
+      </li>
+      <li class="menu-item">
+        <h3 data-i18n="menu_item_2">Чай</h3>
+        <p data-i18n="menu_desc_2">Чорний, зелений та фруктовий чай.</p>
+      </li>
+      <li class="menu-item">
+        <h3 data-i18n="menu_item_3">Торти</h3>
+        <p data-i18n="menu_desc_3">Свіжі торти та тістечка в асортименті.</p>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p data-i18n="brand_name">Кава, чай, торти</p>
+      <p data-i18n="footer_address">вулиця Володимира Великого, 7, Жмеринка</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
