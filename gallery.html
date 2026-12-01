@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея — Кава, чай, торти</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" data-i18n="brand_name">Кава, чай, торти</a>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_services">Меню</a>
+        <a href="gallery.html" class="active" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+      <div class="lang-switch">
+        <button data-lang="uk" class="lang-btn active">UA</button>
+        <button data-lang="ru" class="lang-btn">RU</button>
+        <button data-lang="en" class="lang-btn">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <h1 data-i18n="gallery_heading">Галерея</h1>
+    
+    <div class="gallery-grid">
+      <figure>
+        <img src="images/photo-03.jpg" alt="Кава, чай, торти фото 1" loading="lazy">
+      </figure>
+      <figure>
+        <img src="images/photo-04.jpg" alt="Кава, чай, торти фото 2" loading="lazy">
+      </figure>
+      <figure>
+        <img src="images/photo-05.jpg" alt="Кава, чай, торти фото 3" loading="lazy">
+      </figure>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p data-i18n="brand_name">Кава, чай, торти</p>
+      <p data-i18n="footer_address">вулиця Володимира Великого, 7, Жмеринка</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
